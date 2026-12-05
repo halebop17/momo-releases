@@ -3,24 +3,38 @@
     <channel>
         <title>momo</title>
         <item>
-            <title>momo 1.6</title>
-            <pubDate>Thu, 19 Nov 2026 06:44:29 +0000</pubDate>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+            <title>momo 1.7</title>
+            <pubDate>Sat, 05 Dec 2026 17:10:36 +0000</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
-<h3>Locked folders</h3>
+<h3>Quick note from anywhere</h3>
 <ul>
-<li>Right-click a folder and choose Lock Folder… to lock every note in it, with your locked-notes password.</li>
-<li>A locked folder opens with one tap of Touch ID or your password, and locks again when you leave it, choose Lock Now, or your Mac sleeps.</li>
-<li>Notes you add or move into a locked folder are locked too. Remove Lock… unlocks them all.</li>
+<li>Set a shortcut in Settings ▸ Global shortcuts ▸ Quick note. Press it in any app to get a blank page on its own, without the sidebar or note list: for jotting something down or pasting a bit of code.</li>
+<li>What you type is saved in Active and named from its first words. Close it empty and nothing is kept.</li>
+</ul>
+<h3>Notes name themselves</h3>
+<ul>
+<li>An "Untitled" note takes its name from its title or first words once you press Return after the first line, or when you leave it. Double-click the name to change it as before.</li>
+</ul>
+<h3>Faster with the keyboard</h3>
+<ul>
+<li>⌥⌘↓ and ⌥⌘↑ open the next or previous note in the list, even while you type.</li>
+<li>Delete in the note list moves the note to the Trash and opens the next one. ⌘Z brings it back.</li>
+</ul>
+<h3>Text files from outside your library</h3>
+<ul>
+<li>A .txt, .nfo or other text file you open can be dragged into one of your folders. It moves there; hold Option to copy it instead.</li>
+<li>Right-click it in Active to close it, or to move it to the Trash.</li>
 </ul>
 <h3>Fixes</h3>
 <ul>
-<li>A new note no longer turns into an empty "Untitled" and a conflict copy when iCloud is slow to answer.</li>
+<li>A note no longer appears twice when iCloud is slow to answer after you type or paste.</li>
+<li>A note you bring back with ⌘Z stays, even if iCloud already heard it was deleted.</li>
 </ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/momo-releases/releases/download/v1.6/momo-1.6.dmg" type="application/octet-stream" sparkle:edSignature="rQSdh42/WasEh0lww623KjYmD6p+aQciWtfT6Bj/sTbx0HKKh0xXHssCr+S4BaNowXi4+oJHofQAETnVEFaABA==" length="11510296"/>
+            <enclosure url="https://github.com/halebop17/momo-releases/releases/download/v1.7/momo-1.7.dmg" type="application/octet-stream" sparkle:edSignature="i+O571DhRBoMa/z7fHylLq/3CWR/FYUZy11rkb6rnw3JLVtmf4Ys3QXIeAmr8Y3sLwq092GNmLVO4hFI11b9Dg==" length="11542704"/>
         </item>
     </channel>
 </rss>
