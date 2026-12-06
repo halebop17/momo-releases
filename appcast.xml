@@ -3,38 +3,18 @@
     <channel>
         <title>momo</title>
         <item>
-            <title>momo 1.7</title>
-            <pubDate>Sat, 05 Dec 2026 17:10:36 +0000</pubDate>
-            <sparkle:version>17</sparkle:version>
-            <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
+            <title>momo 1.7.1</title>
+            <pubDate>Sun, 06 Dec 2026 10:02:47 +0000</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
-<h3>Quick note from anywhere</h3>
-<ul>
-<li>Set a shortcut in Settings ▸ Global shortcuts ▸ Quick note. Press it in any app to get a blank page on its own, without the sidebar or note list: for jotting something down or pasting a bit of code.</li>
-<li>What you type is saved in Active and named from its first words. Close it empty and nothing is kept.</li>
-</ul>
-<h3>Notes name themselves</h3>
-<ul>
-<li>An "Untitled" note takes its name from its title or first words once you press Return after the first line, or when you leave it. Double-click the name to change it as before.</li>
-</ul>
-<h3>Faster with the keyboard</h3>
-<ul>
-<li>⌥⌘↓ and ⌥⌘↑ open the next or previous note in the list, even while you type.</li>
-<li>Delete in the note list moves the note to the Trash and opens the next one. ⌘Z brings it back.</li>
-</ul>
-<h3>Text files from outside your library</h3>
-<ul>
-<li>A .txt, .nfo or other text file you open can be dragged into one of your folders. It moves there; hold Option to copy it instead.</li>
-<li>Right-click it in Active to close it, or to move it to the Trash.</li>
-</ul>
 <h3>Fixes</h3>
 <ul>
-<li>A note no longer appears twice when iCloud is slow to answer after you type or paste.</li>
-<li>A note you bring back with ⌘Z stays, even if iCloud already heard it was deleted.</li>
+<li>After Return below a heading, the text cursor on the new line is as tall as normal text, not the heading.</li>
 </ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/momo-releases/releases/download/v1.7/momo-1.7.dmg" type="application/octet-stream" sparkle:edSignature="i+O571DhRBoMa/z7fHylLq/3CWR/FYUZy11rkb6rnw3JLVtmf4Ys3QXIeAmr8Y3sLwq092GNmLVO4hFI11b9Dg==" length="11542704"/>
+            <enclosure url="https://github.com/halebop17/momo-releases/releases/download/v1.7.1/momo-1.7.1.dmg" type="application/octet-stream" sparkle:edSignature="+PewxvELqPja9c+pKYEvYDDzFneHh8cR0Y5av8Hg0ti4UTFq8FJR+e1WR7xeI2eltRvKL1MoV5eos4GRSIMhCg==" length="11543988"/>
         </item>
     </channel>
 </rss>
