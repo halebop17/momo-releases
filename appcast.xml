@@ -3,18 +3,18 @@
     <channel>
         <title>momo</title>
         <item>
-            <title>momo 1.7.1</title>
-            <pubDate>Sun, 06 Dec 2026 10:02:47 +0000</pubDate>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>1.7.1</sparkle:shortVersionString>
+            <title>momo 1.7.2</title>
+            <pubDate>Thu, 10 Dec 2026 06:20:28 +0000</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
 <h3>Fixes</h3>
 <ul>
-<li>After Return below a heading, the text cursor on the new line is as tall as normal text, not the heading.</li>
+<li>The star next to a Quick Access item turns white when that item is open, so it no longer disappears on the peach highlight.</li>
 </ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/momo-releases/releases/download/v1.7.1/momo-1.7.1.dmg" type="application/octet-stream" sparkle:edSignature="+PewxvELqPja9c+pKYEvYDDzFneHh8cR0Y5av8Hg0ti4UTFq8FJR+e1WR7xeI2eltRvKL1MoV5eos4GRSIMhCg==" length="11543988"/>
+            <enclosure url="https://github.com/halebop17/momo-releases/releases/download/v1.7.2/momo-1.7.2.dmg" type="application/octet-stream" sparkle:edSignature="sH16lD/ByHL6B7zcYJrELqijtC7VcGPRooHNCvCvxobAH1IQP9e/Fk69fqald0hCp6Dk7jwQX1Z4CHW7FpPhDA==" length="11544071"/>
         </item>
     </channel>
 </rss>
