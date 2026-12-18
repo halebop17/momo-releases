@@ -3,18 +3,19 @@
     <channel>
         <title>momo</title>
         <item>
-            <title>momo 1.7.2</title>
-            <pubDate>Thu, 10 Dec 2026 06:20:28 +0000</pubDate>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>1.7.2</sparkle:shortVersionString>
+            <title>momo 1.7.3</title>
+            <pubDate>Fri, 18 Dec 2026 16:26:09 +0000</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>1.7.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
-<h3>Fixes</h3>
+<h3>New</h3>
 <ul>
-<li>The star next to a Quick Access item turns white when that item is open, so it no longer disappears on the peach highlight.</li>
+<li>Report a Problem… in the Help menu and a new Support tab in Settings send bug reports, ideas and questions, with screenshots if you like, straight to Monokern support.</li>
+<li>Help menu: momo Manual and What’s New in momo open the manual and the changelog on monokern.app.</li>
 </ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/momo-releases/releases/download/v1.7.2/momo-1.7.2.dmg" type="application/octet-stream" sparkle:edSignature="sH16lD/ByHL6B7zcYJrELqijtC7VcGPRooHNCvCvxobAH1IQP9e/Fk69fqald0hCp6Dk7jwQX1Z4CHW7FpPhDA==" length="11544071"/>
+            <enclosure url="https://github.com/halebop17/momo-releases/releases/download/v1.7.3/momo-1.7.3.dmg" type="application/octet-stream" sparkle:edSignature="fDMj3A0ztApLEz5TT+BDf00eKHZCKeWxzzpNVomRIl+W1US6sr8tRSWHtyLLSS7qc3A1zErTaUaOTWVNtwIBAQ==" length="11914669"/>
         </item>
     </channel>
 </rss>
