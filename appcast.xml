@@ -3,19 +3,42 @@
     <channel>
         <title>momo</title>
         <item>
-            <title>momo 1.7.3</title>
-            <pubDate>Fri, 18 Dec 2026 16:26:09 +0000</pubDate>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>1.7.3</sparkle:shortVersionString>
+            <title>momo 1.8</title>
+            <pubDate>Wed, 23 Dec 2026 09:21:12 +0000</pubDate>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>1.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
-<h3>New</h3>
+<h3>Safer sync</h3>
 <ul>
-<li>Report a Problem… in the Help menu and a new Support tab in Settings send bug reports, ideas and questions, with screenshots if you like, straight to Monokern support.</li>
-<li>Help menu: momo Manual and What’s New in momo open the manual and the changelog on monokern.app.</li>
+<li>momo knows exactly which folder it syncs. If that folder is renamed, moved or on a disk that's unplugged, sync pauses and the sidebar says so, with Find Folder… to point momo at it again. Your iPhone and iPad keep every note.</li>
+<li>Your last edits reach your other devices even if you quit momo right after typing.</li>
+<li>Turning sync off and on again no longer brings back deleted notes or makes conflict copies.</li>
+<li>Don't Sync This Folder asks first, and a note renamed, moved or deleted on another device no longer comes back as a duplicate.</li>
+</ul>
+<h3>Locked notes</h3>
+<ul>
+<li>One lock password on your Mac, iPhone and iPad.</li>
+<li>An open locked note locks again when the Mac sleeps or the screen locks, and its text no longer shows in Browse History.</li>
+</ul>
+<h3>Editing</h3>
+<ul>
+<li>Tab and Shift-Tab nest and un-nest list items.</li>
+<li>Typing in long tables is much faster.</li>
+<li>Return at the start of a heading or list item, inside a code block, and 2 * 3 * 4 all behave as you'd expect. Bold and Italic no longer leave stray asterisks.</li>
+<li>Copying into Mail or Pages gives plain text, and the word count skips markdown symbols.</li>
+<li>Task dates turn red when they're due, and say "Today" or "Tomorrow" correctly after midnight.</li>
+</ul>
+<h3>Also</h3>
+<ul>
+<li>A Window menu, with ⌘M to minimize. Settings and the File menu work with the window closed.</li>
+<li>momo's peach for highlights, search results and footnote numbers. Quick Open, search and suggestions follow your theme's light or dark choice.</li>
+<li>A note that can't be saved says so once, and lets you save it somewhere else or throw the change away.</li>
+<li>A note's history survives renames and moves.</li>
+<li>Many smaller fixes, and the Cheat Sheet and Manual are up to date.</li>
 </ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/momo-releases/releases/download/v1.7.3/momo-1.7.3.dmg" type="application/octet-stream" sparkle:edSignature="fDMj3A0ztApLEz5TT+BDf00eKHZCKeWxzzpNVomRIl+W1US6sr8tRSWHtyLLSS7qc3A1zErTaUaOTWVNtwIBAQ==" length="11914669"/>
+            <enclosure url="https://github.com/halebop17/momo-releases/releases/download/v1.8/momo-1.8.dmg" type="application/octet-stream" sparkle:edSignature="422yzOucxzzU2ETrT2prUPY6aKFZK18j/46vjWy/QDuQ8VkuwZMkJLIn0gkLECE3mUzpJ8KUHQCNUsCfoW9eAQ==" length="12066506"/>
         </item>
     </channel>
 </rss>
