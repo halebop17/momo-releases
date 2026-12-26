@@ -3,18 +3,32 @@
     <channel>
         <title>momo</title>
         <item>
-            <title>momo 1.8.1</title>
-            <pubDate>Wed, 23 Dec 2026 12:44:52 +0000</pubDate>
-            <sparkle:version>22</sparkle:version>
-            <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+            <title>momo 1.8.5</title>
+            <pubDate>Sat, 26 Dec 2026 14:00:19 +0000</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>1.8.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
+<h3>Copy and paste</h3>
+<ul>
+<li>Copy and Cut work again in .txt and other plain text files, and in notes outside Clean mode. Since 1.8 they left the clipboard empty.</li>
+<li>Right-clicking selected text always shows Cut, Copy and Paste. Another app’s menu could open there instead.</li>
+<li>Cut, Copy and Paste in the right-click menu are no longer grey when momo isn’t the front window.</li>
+</ul>
+<h3>Close files from the note list</h3>
+<ul>
+<li>Point at a file from outside your folders and a small cross shows on its card. Click it to close the file; it stays on your disk.</li>
+</ul>
+<h3>Search</h3>
+<ul>
+<li>The search box now says what it does: “Search all notes”. It also finds the files in Active from outside your folders.</li>
+</ul>
 <h3>Fixes</h3>
 <ul>
-<li>The empty space at the top of the sidebar, next to the window buttons, drags the window again, like the rest of the top bar.</li>
+<li>Sync no longer gets stuck when iCloud has lost its copy of a note: momo sends the note again.</li>
 </ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/momo-releases/releases/download/v1.8.1/momo-1.8.1.dmg" type="application/octet-stream" sparkle:edSignature="qttOVCs3Y2ACdIofUNfLXh+q21ka14YW8UUMS71zn8IbWYj5PIdbXwplpL1v2lJhmdau8GpV1esSMhvHYqyXDQ==" length="12067016"/>
+            <enclosure url="https://github.com/halebop17/momo-releases/releases/download/v1.8.5/momo-1.8.5.dmg" type="application/octet-stream" sparkle:edSignature="or6T5+VLRuSvLNfeNcsQttDVce9jwS8SzJOUSxVJo6BkOp0jCQdp8FLik11zzypPHicMvaz6dOovnl9QMYKhAg==" length="12084012"/>
         </item>
     </channel>
 </rss>
