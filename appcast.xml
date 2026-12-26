@@ -3,18 +3,19 @@
     <channel>
         <title>momo</title>
         <item>
-            <title>momo 1.8.1</title>
-            <pubDate>Wed, 23 Dec 2026 12:44:52 +0000</pubDate>
-            <sparkle:version>22</sparkle:version>
-            <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+            <title>momo 1.8.4</title>
+            <pubDate>Sat, 26 Dec 2026 09:31:52 +0000</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>1.8.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
 <h3>Fixes</h3>
 <ul>
-<li>The empty space at the top of the sidebar, next to the window buttons, drags the window again, like the rest of the top bar.</li>
+<li>Copy and Cut work again in .txt and other plain text files, and in notes outside Clean mode. Since 1.8 they left the clipboard empty.</li>
+<li>Cut, Copy and Paste in the right-click menu are no longer grey when momo isn’t the front window.</li>
 </ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/momo-releases/releases/download/v1.8.1/momo-1.8.1.dmg" type="application/octet-stream" sparkle:edSignature="qttOVCs3Y2ACdIofUNfLXh+q21ka14YW8UUMS71zn8IbWYj5PIdbXwplpL1v2lJhmdau8GpV1esSMhvHYqyXDQ==" length="12067016"/>
+            <enclosure url="https://github.com/halebop17/momo-releases/releases/download/v1.8.4/momo-1.8.4.dmg" type="application/octet-stream" sparkle:edSignature="sDdfHhw1GjEsJ98NuZtKLBeUwo19ngUrBNzEZ3Rcu6XNhjKE730qVudDKK2ydWOIxWH+5Qkl+Wx7pO1lCwHpAQ==" length="12083982"/>
         </item>
     </channel>
 </rss>
